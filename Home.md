@@ -1,4 +1,4 @@
-Simple tree data structure for GameMaker Studio.
+Simple [tree data structure](https://en.wikipedia.org/wiki/Tree_(data_structure)) for GameMaker Studio.
 
 ## Function list
 
