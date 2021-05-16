@@ -1,9 +1,11 @@
 DOT language:
-    https://en.wikipedia.org/wiki/DOT_(graph_description_language)
+
+https://en.wikipedia.org/wiki/DOT_(graph_description_language)
     
 Visualize DOT:
-    http://www.webgraphviz.com
-    http://www.graphviz.org
+
+* http://www.webgraphviz.com
+* http://www.graphviz.org
 
 ![tree_example](images/tree_example.png)
 
