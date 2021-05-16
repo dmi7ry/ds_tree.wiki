@@ -1,0 +1,1 @@
+![tree_cut_node](images/tree_cut_node.png)
