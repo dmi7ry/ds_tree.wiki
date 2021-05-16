@@ -18,7 +18,7 @@ This function is used to create a new ds_tree and will return its id which is th
 ### ds_tree_height(tree)
 ### ds_tree_insert_node()
 ### ds_tree_size()
-### ds_tree_split_node()
+### [[ds_tree_split_node()|ds_tree_split_node]]
 
 ## Properties
 
