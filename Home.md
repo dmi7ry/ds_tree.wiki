@@ -1,5 +1,11 @@
 Simple [tree data structure](https://en.wikipedia.org/wiki/Tree_(data_structure)) for GameMaker Studio.
 
+**It doesn't draw the data structure on the screen, it's just a data structure like ds_list or ds_map.**
+
+Visual representation of tree data structure
+
+![tree_node_types](https://github.com/dmi7ry/ds_tree/wiki/images/tree_node_types.png)
+
 # Function list
 
 ## Basic
