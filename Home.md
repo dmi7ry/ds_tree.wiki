@@ -11,7 +11,7 @@ This function is used to create a new ds_tree and will return its id which is th
 ### [[ds_tree_add(node, name, value, [is_node])|ds_tree_add]]
 ### ds_tree_add_tree(target_node, node)
 ### ds_tree_clear(tree)
-### ds_tree_cut_node(node)
+### [[ds_tree_cut_node(node)|ds_tree_cut_node]]
 ### ds_tree_destroy(id, [only_clear])
 ### ds_tree_find_name(tree, name)
 ### ds_tree_find_value(tree, name)
