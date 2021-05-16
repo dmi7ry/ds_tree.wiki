@@ -8,7 +8,7 @@ Simple [tree data structure](https://en.wikipedia.org/wiki/Tree_(data_structure)
 
 This function is used to create a new ds_tree and will return its id which is then used to access the data structure in all other ds_tree functions.
 
-### ds_tree_add(node, name, value, [is_node])
+### [[ds_tree_add(node, name, value, [is_node])|ds_tree_add]]
 ### ds_tree_add_tree(target_node, node)
 ### ds_tree_clear(tree)
 ### ds_tree_cut_node(node)
