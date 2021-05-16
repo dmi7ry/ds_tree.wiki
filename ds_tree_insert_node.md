@@ -1,0 +1,1 @@
+![tree_insert_node](images/tree_insert_node.png)
