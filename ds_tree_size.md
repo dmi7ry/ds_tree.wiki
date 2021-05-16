@@ -1,0 +1,1 @@
+![tree_size](images/tree_size.png)
