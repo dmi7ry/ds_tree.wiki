@@ -23,7 +23,7 @@ This function is used to create a new ds_tree and will return its id which is th
 ### ds_tree_find_value(tree, name)
 ### ds_tree_height(tree)
 ### ds_tree_insert_node()
-### ds_tree_size()
+### [[ds_tree_size()|ds_tree_size]]
 ### [[ds_tree_split_node()|ds_tree_split_node]]
 
 ## Properties
@@ -43,7 +43,7 @@ This function is used to create a new ds_tree and will return its id which is th
 ### ds_tree_to_array(tree)
 ### ds_tree_to_string(tree)
 ### ds_tree_print_values(node, level)
-### ds_tree_to_DOT(tree, [colored])
+### [[ds_tree_to_DOT(tree, [colored])|ds_tree_to_dot]]
 ### ds_tree_print_DOT(tree, [colored])
 
 ## Reference counter for data structures
